@@ -14,9 +14,10 @@
   <a href="https://www.linkedin.com/in/gustavo-nicacio-aydelkop-82915a212/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <img src="https://img.shields.io/badge/Open_to-Internships-16876C?style=for-the-badge" alt="Open to internships">
-  <img src="https://img.shields.io/badge/Based_in-São_Paulo-263746?style=for-the-badge" alt="São Paulo">
+  <img src="https://img.shields.io/badge/Open%20to%20Internships-16876C?style=for-the-badge" alt="Open to Internships">
+  <img src="https://img.shields.io/badge/Sao%20Paulo%2C%20Brazil-263746?style=for-the-badge" alt="Sao Paulo, Brazil">
 </p>
+
 
 ---
 
